@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IceY | Ice Is Out</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #252525;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+}
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 12px;
+}
+
+.hero {
+  min-height: 78vh;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.small {
+  color: #888;
+  letter-spacing: 5px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(90px, 18vw, 175px);
+  letter-spacing: -10px;
+  line-height: .85;
+}
+
+h1 span {
+  color: #555;
+}
+
+.tagline {
+  margin-top: 30px;
+  letter-spacing: 4px;
+  color: #aaa;
+}
+
+.description {
+  color: #888;
+  line-height: 1.8;
+  max-width: 430px;
+  margin-top: 20px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.btn {
+  color: white;
+  border: 1px solid #777;
+  padding: 15px 24px;
+  text-decoration: none;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+section.info {
+  padding: 65px 10%;
+  border-top: 1px solid #252525;
+}
+
+.info h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.info p {
+  color: #888;
+  max-width: 550px;
+  line-height: 1.9;
+}
+
+footer {
+  padding: 30px 10%;
+  color: #666;
+  border-top: 1px solid #252525;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header { padding: 22px 6%; }
+  nav a { margin-left: 8px; font-size: 10px; }
+  .hero { padding: 80px 7%; }
+  h1 { letter-spacing: -5px; }
+  footer { gap: 15px; flex-wrap: wrap; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">IceY.</div>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#content">CONTENT</a>
+    <a href="mailto:ices7n@gmail.com">CONTACT</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="small">CREATIVITY. CULTURE. ENTERTAINMENT.</div>
+
+  <h1>ICE<span>Y.</span></h1>
+
+  <div class="tagline">ICE IS OUT 🧊</div>
+
+  <p class="description">
+    Welcome to my world. A creative space built on
+    storytelling, entertainment, campus culture
+    and authentic conversations.
+  </p>
+
+  <div class="buttons">
+    <a class="btn" href="https://www.tiktok.com/" target="_blank">TIKTOK ↗</a>
+    <a class="btn" href="https://www.instagram.com/" target="_blank">INSTAGRAM ↗</a>
+    <a class="btn" href="mailto:ices7n@gmail.com">CONTACT ↗</a>
+  </div>
+</div>
+
+<section class="info" id="about">
+  <h2>THE BRAND.</h2>
+  <p>
+    IceY is more than a username.
+    It's a creative identity built around originality,
+    personality and a different perspective.
+  </p>
+</section>
+
+<section class="info" id="content">
+  <h2>THE CONTENT.</h2>
+  <p>
+    Street interviews. Campus conversations.
+    Entertainment. Real people and real stories.
+    This is where creativity meets culture.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <span>© 2026 IceY</span>
+  <span>ICE IS OUT 🧊</span>
+</footer>
+
+</body>
+</html>
